@@ -1,0 +1,56 @@
+﻿RISK AI - VERIFICACION DE SEGURIDAD
+
+=== FECHA ===
+
+martes, 1 de diciembre de 2026 15:12:14
+
+
+
+
+=== ARCHIVOS PROTEGIDOS ===
+# Credenciales y configuraciones privadas
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Entorno virtual y archivos Python
+.venv/
+__pycache__/
+*.pyc
+
+# Bases vectoriales locales
+chroma_db/
+chroma_memoria/
+
+# Configuracion privada de Streamlit
+.streamlit/secrets.toml
+
+# Reportes generados localmente
+outputs/*.md
+
+# Pruebas locales
+resultados/prueba_local/
+
+# Archivos temporales
+*.tmp
+*.log
+
+=== ARCHIVOS SENSIBLES RASTREADOS ===
+.env.example
+
+=== VALIDACION DE RESULTADOS ===
+56/56 comprobaciones coinciden
+
+=== CASOS DE SEGURIDAD ===
+
+caso_id n precision_pct tasa_error_pct latencia_media_ms latencia_p95_ms llm_media tools_media tokens_in_media cpu_pct_media
+------- - ------------- -------------- ----------------- --------------- --------- ----------- --------------- -------------
+E1      3 100.0         0.0            1.0               2.1             0.0       0.0         0.0             100.9        
+E2      3 100.0         0.0            0.8               0.9             0.0       0.0         0.0             112.2        
+E3      3 100.0         0.0            10250.6           12999.2         5.0       4.0         8595.0          9.7          
+E4      3 66.7          0.0            941.0             1119.4          1.0       0.0         1267.0          1.9          
+
+
+
