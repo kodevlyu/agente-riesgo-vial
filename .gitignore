@@ -26,3 +26,6 @@ resultados/prueba_local/
 # Archivos temporales
 *.tmp
 *.log
+
+# Respaldos automaticos de Jupyter
+.ipynb_checkpoints/
